@@ -1,0 +1,134 @@
+
+.background-3d {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.floating-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.65;
+  filter: blur(1px);
+  box-shadow:
+    inset -12px -12px 25px rgba(130, 70, 150, 0.15),
+    inset 8px 8px 20px rgba(255, 255, 255, 0.8),
+    0 15px 35px rgba(180, 100, 190, 0.2);
+  animation: float3D 9s ease-in-out infinite;
+}
+
+/* Large pink bubble */
+.shape-one {
+  width: 190px;
+  height: 190px;
+  top: 12%;
+  left: 5%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #ffb6dc 45%,
+    #e879b9
+  );
+}
+
+/* Lavender bubble */
+.shape-two {
+  width: 145px;
+  height: 145px;
+  top: 55%;
+  right: 8%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #d8c5ff 45%,
+    #a78bfa
+  );
+  animation-delay: 2s;
+}
+
+/* Small pink bubble */
+.shape-three {
+  width: 95px;
+  height: 95px;
+  bottom: 10%;
+  left: 25%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #ffc8e5 45%,
+    #f472b6
+  );
+  animation-delay: 3s;
+}
+
+/* Purple bubble */
+.shape-four {
+  width: 120px;
+  height: 120px;
+  top: 25%;
+  right: 25%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #d9caff 45%,
+    #a78bfa
+  );
+  animation-delay: 1s;
+}
+
+/* Tiny bubble */
+.shape-five {
+  width: 65px;
+  height: 65px;
+  bottom: 25%;
+  right: 35%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #ffb6dc 45%,
+    #ec4899
+  );
+  animation-delay: 4s;
+}
+
+/* Extra bubble */
+.shape-six {
+  width: 80px;
+  height: 80px;
+  top: 70%;
+  left: 8%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #d8c5ff 45%,
+    #a78bfa
+  );
+  animation-delay: 2.5s;
+}
+
+/* Extra large bubble */
+.shape-seven {
+  width: 160px;
+  height: 160px;
+  top: 5%;
+  right: 5%;
+  background: radial-gradient(
+    circle at 30% 25%,
+    #ffffff,
+    #ffc8e5 45%,
+    #e879b9
+  );
+  animation-delay: 3.5s;
+}
+
+@keyframes float3D {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+
+  50% {
+    transform: translateY(-40px) rotate(20deg);
+  }
+}

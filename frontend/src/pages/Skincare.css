@@ -1,0 +1,64 @@
+
+.skincare-page {
+  padding: 50px;
+  text-align: center;
+  min-height: 80vh;
+  background: transparent;
+}
+
+.skincare-page h1 {
+  color: #d63384;
+  font-size: 38px;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.skincare-page p {
+  color: #555;
+  margin-bottom: 45px;
+  font-size: 18px;
+}
+
+.skincare-page .product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 30px;
+  justify-items: center;
+}
+
+@media (max-width: 1000px) {
+  .skincare-page .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .skincare-page {
+    padding: 35px 5%;
+  }
+
+  .skincare-page h1 {
+    font-size: 30px;
+  }
+
+  .skincare-page p {
+    font-size: 16px;
+  }
+
+  .skincare-page .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 600px) {
+  .skincare-page {
+    padding: 35px 5%;
+  }
+
+  .skincare-page h1 {
+    font-size: 28px;
+  }
+
+  .skincare-page p {
+    font-size: 16px;
+  }
+}

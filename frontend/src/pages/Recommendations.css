@@ -1,0 +1,144 @@
+
+.recommendations-page {
+  padding: 50px;
+  text-align: center;
+  min-height: 80vh;
+  background: transparent;
+}
+
+.recommendations-page h1 {
+  color: #d63384;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.recommendations-page p {
+  color: #555;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+.recommendations-page form {
+  max-width: 480px;
+  margin: 35px auto;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(80, 40, 110, 0.1);
+}
+
+.recommendations-page label {
+  text-align: left;
+  font-weight: 600;
+  color: #444;
+}
+
+.recommendations-page select {
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #d9c5ed;
+  background: #fff;
+  font-size: 15px;
+  outline: none;
+}
+
+.recommendations-page select:focus {
+  border-color: #d63384;
+}
+
+.recommendations-page button {
+  padding: 13px;
+  border-radius: 25px;
+  border: none;
+  background-color: #d63384;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.recommendations-page button:hover {
+  background-color: #ad2166;
+}
+
+.recommendations-page button[type="button"] {
+  background-color: #777;
+}
+
+.recommendations-page button[type="button"]:hover {
+  background-color: #555;
+}
+
+.no-products {
+  color: #d63384;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 30px;
+  text-align: center;
+}
+
+.recommendations-page .product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  justify-items: center;
+}
+
+@media (max-width: 550px) {
+  .recommendations-page {
+    padding: 35px 5%;
+  }
+
+  .recommendations-page h1 {
+    font-size: 30px;
+  }
+
+  .recommendations-page form {
+    padding: 22px;
+  }
+}
+.recommendations-page .find-button {
+  background: linear-gradient(135deg, #e879b9, #a78bfa);
+}
+
+.recommendations-page .clear-button {
+  background: #fff;
+  color: #d63384;
+  border: 1px solid #bfb5ba;
+}
+
+.recommendations-page .clear-button:hover {
+  background: #fff0f6;
+}
+.results-heading {
+  color: #d63384;
+  font-size: 28px;
+  margin: 35px 0 25px;
+  text-align: center;
+}
+@media (max-width: 600px) {
+  .recommendations-page {
+    padding: 30px 5%;
+  }
+
+  .recommendations-page form {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .recommendations-page select {
+    font-size: 14px;
+  }
+
+  .results-heading {
+    font-size: 23px;
+  }
+
+  .no-products {
+    font-size: 14px;
+  }
+}
